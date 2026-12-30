@@ -1,6 +1,6 @@
 # Hi, I'm Alejandro Ortiz 👋
 
-I'm an Artificial Intelligence Engineering student based in Xalapa, Mexico. I like building tools that solve real work problems: I developed a Python agent that analyzes Excel files, detects how the data was transformed and generates the project requirements. I also programmed a robot in ROS to travel through hallways.
+I'm an Artificial Intelligence Engineering student based in Xalapa, Mexico. I like building tools that solve real work problems: I developed a Python agent that analyzes Excel files, detects how the data was transformed and generates the project requirements.
 
 💼 **Looking for a remote internship or junior role in AI, data or automation.**
 
@@ -8,9 +8,46 @@ I'm an Artificial Intelligence Engineering student based in Xalapa, Mexico. I li
 
 ## 🚀 Featured projects
 
-- **[Pesca Profunda](https://github.com/Andrecha13/Proyecto-final-optimizacion---videojuego)** (Python, Pygame): team-built video game that teaches simulated annealing.
-- **[Fish weight prediction](https://github.com/AlexOF1205/Evaluaci-n-y-comparaci-n-de-modelos-de-regresi-n-lineal-en-R)** (R): regression models compared with cross-validation, cutting error (RMSE) by 48%.
-- **[Protein classification](https://github.com/AlexOF1205/Clasificaci-n-de-localizaci-n-de-celular-de-prote-nas)** (PyTorch): neural network for 10 classes, with 62.6% test accuracy.
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>Xalapa Route Finder</h3>
+      <img src="images/routes.png" width="100%" alt="Shortest route on the Xalapa street map">
+      <br><br>
+      <a href="https://github.com/AlexOF1205/Algoritmos-de-caminos-m-nimos"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <p>Finds the shortest route between two points on the city's real street map, using A* and Dijkstra.</p>
+      <p><b>Python · OSMnx · Matplotlib</b></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Pesca Profunda</h3>
+      <img src="images/pesca.gif" width="100%" alt="Pesca Profunda gameplay">
+      <br><br>
+      <a href="https://github.com/Andrecha13/Proyecto-final-optimizacion---videojuego"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <p>Video game that teaches simulated annealing. Built in a team of three; I programmed part of the algorithm and interface.</p>
+      <p><b>Python · Pygame</b></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>Atari DQN Agent</h3>
+      <img src="images/atari.gif" width="100%" alt="DQN agent playing Alien">
+      <br><br>
+      <a href="https://github.com/AlexOF1205/PROYECTO-DEEP-Q-LEARNING"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <p>Reinforcement learning agent configured and trained to play Alien.</p>
+      <p><b>Python · RL-Baselines3 Zoo</b></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Fish Weight Prediction</h3>
+      <img src="images/fish.png" width="100%" alt="Actual and predicted fish weight">
+      <br><br>
+      <a href="https://github.com/AlexOF1205/Evaluaci-n-y-comparaci-n-de-modelos-de-regresi-n-lineal-en-R"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <p>Regression models compared with cross-validation, cutting error (RMSE) by 48%.</p>
+      <p><b>R</b></p>
+    </td>
+  </tr>
+</table>
+
+**Also:** [Protein classification](https://github.com/AlexOF1205/Clasificaci-n-de-localizaci-n-de-celular-de-prote-nas), a PyTorch neural network for 10 classes with 62.6% test accuracy.
 
 ## 💻 Tech stack
 
