@@ -11,36 +11,24 @@ I'm an Artificial Intelligence Engineering student based in Xalapa, Mexico. I li
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <h3>Xalapa Route Finder</h3>
-      <img src="images/routes.png" width="100%" alt="Shortest route on the Xalapa street map">
-      <br><br>
-      <a href="https://github.com/AlexOF1205/Algoritmos-de-caminos-m-nimos"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
-      <p>Finds the shortest route between two points on the city's real street map, using A* and Dijkstra.</p>
+      <a href="https://github.com/AlexOF1205/Algoritmos-de-caminos-m-nimos"><img src="images/routes.gif" width="100%" alt="Xalapa Route Finder: view project"></a>
+      <p>Finds the shortest route between two points on the city's real street map, using A* and Dijkstra. The animation uses a sample map.</p>
       <p><b>Python · OSMnx · Matplotlib</b></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3>Pesca Profunda</h3>
-      <img src="images/pesca.gif" width="100%" alt="Pesca Profunda gameplay">
-      <br><br>
-      <a href="https://github.com/Andrecha13/Proyecto-final-optimizacion---videojuego"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <a href="https://github.com/Andrecha13/Proyecto-final-optimizacion---videojuego"><img src="images/pesca.gif" width="100%" alt="Pesca Profunda: view project"></a>
       <p>Video game that teaches simulated annealing. Built in a team of three; I programmed part of the algorithm and interface.</p>
       <p><b>Python · Pygame</b></p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <h3>Atari DQN Agent</h3>
-      <img src="images/atari.gif" width="100%" alt="DQN agent playing Alien">
-      <br><br>
-      <a href="https://github.com/AlexOF1205/PROYECTO-DEEP-Q-LEARNING"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <a href="https://github.com/AlexOF1205/PROYECTO-DEEP-Q-LEARNING"><img src="images/atari.gif" width="100%" alt="Atari DQN Agent: view project"></a>
       <p>Reinforcement learning agent configured and trained to play Alien.</p>
       <p><b>Python · RL-Baselines3 Zoo</b></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3>Fish Weight Prediction</h3>
-      <img src="images/fish.png" width="100%" alt="Actual and predicted fish weight">
-      <br><br>
-      <a href="https://github.com/AlexOF1205/Evaluaci-n-y-comparaci-n-de-modelos-de-regresi-n-lineal-en-R"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <a href="https://github.com/AlexOF1205/Evaluaci-n-y-comparaci-n-de-modelos-de-regresi-n-lineal-en-R"><img src="images/fish.gif" width="100%" alt="Fish Weight Prediction: view project"></a>
       <p>Regression models compared with cross-validation, cutting error (RMSE) by 48%.</p>
       <p><b>R</b></p>
     </td>
