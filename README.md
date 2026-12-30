@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Artificial Intelligence Engineering student based in Xalapa, Mexico.<br><br>🤖 I'm currently working on a Python agent that analyzes Excel files, detects how the data was transformed and generates project requirements.<br><br>🦾 I also programmed a robot in ROS to travel through hallways.<br><br>🧠 Ask me about Python, neural networks, LLM integration and optimization algorithms.<br><br>💼 I'm looking for a remote internship or junior role in AI, data or automation.<br>
+I'm Alejandro Ortiz, an Artificial Intelligence Engineering student based in Xalapa, Mexico. I like building tools that solve real work problems: I developed a Python agent that analyzes Excel files, detects how the data was transformed and generates the project requirements. I also programmed a robot in ROS to travel through hallways, and I've worked with neural networks, regression models and optimization algorithms. I'm looking for a remote internship or junior role in AI, data or automation.<br>
 
 
 ## 🌐 Socials:
