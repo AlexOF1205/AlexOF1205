@@ -10,8 +10,15 @@ I'm an Artificial Intelligence Engineering student based in Xalapa, Mexico. I li
 
 <table>
   <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/AlexOF1205/comuniquemonos-lsm"><img src="images/lsm.gif" width="70%" alt="Comuniquémonos: view project"></a>
+      <p>Desktop app that teaches the five vowels in sign language. It shows each sign, asks you to repeat it on camera and recognizes it in real time from 21 hand landmarks. Trained on 500 samples from one person; testing with more people is the next step.</p>
+      <p><b>Python · MediaPipe · OpenCV · scikit-learn · Tkinter</b></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/AlexOF1205/Algoritmos-de-caminos-m-nimos"><img src="images/routes.gif" width="100%" alt="Xalapa Route Finder: view project"></a>
+      <a href="https://github.com/AlexOF1205/xalapa-route-finder"><img src="images/routes.gif" width="100%" alt="Xalapa Route Finder: view project"></a>
       <p>Finds the shortest route between two points on the city's real street map, using A* and Dijkstra. The animation uses a sample map.</p>
       <p><b>Python · OSMnx · Matplotlib</b></p>
     </td>
@@ -23,19 +30,19 @@ I'm an Artificial Intelligence Engineering student based in Xalapa, Mexico. I li
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/AlexOF1205/PROYECTO-DEEP-Q-LEARNING"><img src="images/atari.gif" width="100%" alt="Atari DQN Agent: view project"></a>
+      <a href="https://github.com/AlexOF1205/atari-dqn-agent"><img src="images/atari.gif" width="100%" alt="Atari DQN Agent: view project"></a>
       <p>Reinforcement learning agent configured and trained to play Alien.</p>
       <p><b>Python · RL-Baselines3 Zoo</b></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/AlexOF1205/Evaluaci-n-y-comparaci-n-de-modelos-de-regresi-n-lineal-en-R"><img src="images/fish.gif" width="100%" alt="Fish Weight Prediction: view project"></a>
+      <a href="https://github.com/AlexOF1205/fish-weight-regression-r"><img src="images/fish.gif" width="100%" alt="Fish Weight Prediction: view project"></a>
       <p>Regression models compared with cross-validation, cutting error (RMSE) by 48%.</p>
       <p><b>R</b></p>
     </td>
   </tr>
 </table>
 
-**Also:** [Protein classification](https://github.com/AlexOF1205/Clasificaci-n-de-localizaci-n-de-celular-de-prote-nas), a PyTorch neural network for 10 classes with 62.6% test accuracy.
+**Also:** [Protein classification](https://github.com/AlexOF1205/protein-classification-pytorch), a PyTorch neural network for 10 classes with 62.6% test accuracy.
 
 ## 💻 Tech stack
 
